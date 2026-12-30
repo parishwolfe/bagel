@@ -21,6 +21,13 @@ IB Gateway must be running and logged in (paper), with the API enabled
 `127.0.0.1`, socket port `4002`). Connection settings default to those values
 and can be overridden via `.env` (see `.env.example`).
 
+## Global research
+
+[Global history and opening returns](plans/global-history.md) covers the 49-series
+registry, read-only Gateway probe, resumable backfill, coverage and offline study.
+Run `uv run bagel-research probe` for discovery and `uv run bagel-research backfill --eligible`
+to resume eligible contracts. Run `uv run python -m unittest discover -s tests` offline.
+
 ## Data model
 
 Two series are **downloaded** directly from IB and stored in the catalog:

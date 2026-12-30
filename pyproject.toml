@@ -8,12 +8,15 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "ib-async>=3.1,<4",
     "instaloader>=4.16",
     "nautilus-trader==2.0.0rc9",
     "pandas>=3.1.1",
+    "pyarrow>=23,<28",
 ]
 
 [project.scripts]
+bagel-research = "bagel.research.__main__:main"
 bagel = "bagel:main"
 bagel-download = "bagel.ingest.ib_history:main"
 bagel-firstrate = "bagel.ingest.firstrate:main"

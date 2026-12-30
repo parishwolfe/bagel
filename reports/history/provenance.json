@@ -1,0 +1,25 @@
+{
+  "availability": "modeled minutes +60s, daily futures +24h, other daily +1h",
+  "checkpoint": 1501,
+  "inputs": {
+    "instruments.csv": "f08832580624bdae072225150891a9c425f99599e6274226ddf119153448ea5f",
+    "universe.json": "b8d07c93e999b9bcf0e0bbd3980c55919671accafa6ff7d8b2af3447989ed53e",
+    "volatility.csv": "b58a3765c9ba811287358526bb9dbf4e269e0a53cca34433e0d65e559665b6e4"
+  },
+  "last_connection": "ok",
+  "last_retrieved": "2026-12-29T18:47:26.862339+00:00",
+  "latest_curated_batch": 1501,
+  "provider": "IBKR Gateway",
+  "registry": 1,
+  "requests": 1492,
+  "schedules": "IBKR HISTORICAL SCHEDULE, same RTH policy as history",
+  "server_time": "2026-12-29T18:35:04+00:00",
+  "total_rows": 518850,
+  "versions": {
+    "bagel": "0.1.0",
+    "ib-async": "3.1.0",
+    "pandas": "3.1.1",
+    "pyarrow": "27.0.0",
+    "python": "3.14.10"
+  }
+}

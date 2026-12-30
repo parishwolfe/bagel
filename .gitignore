@@ -130,3 +130,4 @@ cython_debug/
 data/
 /src/capers/targets.txt
 research-papers/
+*.csv

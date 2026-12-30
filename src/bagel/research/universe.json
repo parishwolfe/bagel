@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "markets": {
+    "US": {
+      "equity": "SPX",
+      "vol": "VIX",
+      "fx": "DX"
+    },
+    "EU": {
+      "equity": "ESTX50",
+      "vol": "V2TX",
+      "fx": "EURUSD"
+    },
+    "DE": {
+      "equity": "DAX",
+      "vol": "V1X",
+      "fx": "EURUSD"
+    },
+    "CH": {
+      "equity": "SMI",
+      "vol": "V3X",
+      "fx": "USDCHF"
+    },
+    "JP": {
+      "equity": "N225",
+      "vol": "NKVI",
+      "fx": "USDJPY"
+    },
+    "HK": {
+      "equity": "HSI",
+      "vol": "VHSI",
+      "fx": "USDHKD"
+    },
+    "AU": {
+      "equity": "XJO",
+      "vol": "XVI",
+      "fx": "AUDUSD"
+    }
+  },
+  "commodities": [
+    "CL",
+    "B",
+    "NG",
+    "RB",
+    "HO",
+    "GC",
+    "SI",
+    "HG",
+    "PL",
+    "PA",
+    "ZC",
+    "ZW",
+    "ZS",
+    "KC",
+    "SB"
+  ],
+  "additional_volatility": [
+    "GVZ",
+    "OVX",
+    "VXN",
+    "RVX",
+    "VXD"
+  ],
+  "additional_fx": [
+    "USDCNH",
+    "USDCAD",
+    "GBPUSD",
+    "EURJPY",
+    "AUDJPY",
+    "GBPJPY",
+    "EURCHF",
+    "AUDCAD",
+    "AUDNZD"
+  ]
+}
