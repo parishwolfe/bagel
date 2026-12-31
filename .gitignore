@@ -130,3 +130,27 @@ cython_debug/
 data/
 /src/capers/targets.txt
 research-papers/
+
+# Tabular & spreadsheets
+*.csv
+*.tsv
+*.xlsx
+*.xls
+
+# Columnar & array formats
+*.parquet
+*.feather
+*.arrow
+*.h5
+*.npy
+*.npz
+
+# Databases
+*.db
+*.sqlite
+
+# Serialized & compressed data
+*.pkl
+*.pickle
+*.zip
+*.gz
